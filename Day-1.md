@@ -33,9 +33,9 @@ ls -l: Displays permission to files and directories also displays otheradditiona
 ls -la: Displays permissions to files and directories,including hidden files.This is a combination of the other two options. 
 
 
-
+______________________
 DAY2
-
+_______________________
 ** DOCKER**
 
   In DevOps,Docker is a platform that utilizes containerization to package and deploy applications. It allows developers to bundle their application code,runtime,system tools,libraries,and dependencies into a single unit called a container.
@@ -77,9 +77,9 @@ app.run(host="0.0.0.0")
 docker run -p 5000:5000 flask-app 
 
 
-
+____________
 DAY3
-
+__________
 **GIT**
    Git it is a free and open-source distributed version control system used for tracking changes in source code during software development.it allows developers to collaborate on projects,manage different versions of their code and easily revert to previous states. Git is the most popular version control system and is considered the standard of software development. 
 
@@ -112,9 +112,9 @@ git config --list  git config --global user.name "My github username"
 
 6) docker node ls
 
-
+____________
 DAY4
-
+______________
 
 GIT: Git is a distributed version control system used to track changes in source code during software development. It allows multiple developers to work on project simultaneously, manage code history,collaborate efficiently.
 
@@ -167,3 +167,32 @@ HTML CODE :
 
 <title>Welcome</title>
 Welcome
+
+__________
+DAY5
+____________
+docker network create --driver overlay vote 
+
+docker network ls
+
+docker node ls
+
+docker service create --network vote --name voteapp --replicas 6 -p 8080:80 docker/example-voting-app-vote
+
+
+docker service ls 
+
+docker service ps voteapp 
+
+
+
+docker run --name supergrok -d jpetazzo/supergrok 
+
+
+docker logs supergrok
+
+
+
+docker service create --name redis --network vote redis 
+
+docker service ls
