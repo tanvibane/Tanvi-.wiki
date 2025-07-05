@@ -1,4 +1,5 @@
 ** DOCKER**
+
   In DevOps,Docker is a platform that utilizes containerization to package and deploy applications. It allows developers to bundle their application code,runtime,system tools,libraries,and dependencies into a single unit called a container.
 FROM alpine
 run apk add-no-cache curl
