@@ -95,3 +95,6 @@ if _name_ == "_main_":
 CODE:
 from Crypto.Cipher import AES
 import hashlib
+# Encryption (bad practice: ECB mode, hardcoded key)
+encrypted = encrypt_message(message)
+print 
